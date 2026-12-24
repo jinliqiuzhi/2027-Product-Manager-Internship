@@ -1,7 +1,1120 @@
 {
-  "updated": "2026-12-23",
-  "from": "2026-11-24",
+  "updated": "2026-12-24",
+  "from": "2026-11-25",
   "jobs": [
+    {
+      "id": 1223137,
+      "title": "智能项目岗",
+      "company": "平安集团",
+      "brand": "中国平安",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2QE0wb3iS9dY3xwaeEN9XxT.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://campus.pingan.com/positionDetail?positionId=129550eab1e2327ca287599d7149149e",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "AI产品经理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "经济学",
+        "金融学",
+        "保险学",
+        "数学类",
+        "计算机类",
+        "管理学"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "保险学、金融学、经济学、管理学、数学、计算机等相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-23T13:42:42",
+      "first_seen_at": "2026-12-23T21:02:22.736918",
+      "last_seen_at": "2026-12-23T21:04:20.054179"
+    },
+    {
+      "id": 1222397,
+      "title": "播放体验产品经理实习生",
+      "company": "哔哩哔哩",
+      "brand": "哔哩哔哩",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4qYxCi2zMBQd2BNVnt48jDJi.png",
+      "company_tags": [
+        "internet",
+        "listed"
+      ],
+      "url": "https://jobs.bilibili.com/campus/positions/31843",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "移动产品经理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": "本科及以上学历在校生，专业不限，能够每周实习 4 天及以上，连续实习 4 个月以上，长期实习优先。",
+      "major_requirement": "专业不限",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "数据分析能力",
+        "产品文档撰写能力"
+      ],
+      "posted_at": "2026-12-23T07:27:32",
+      "first_seen_at": "2026-12-23T20:01:01.116148",
+      "last_seen_at": "2026-12-23T20:02:24.200470"
+    },
+    {
+      "id": 1222342,
+      "title": "关注页策略产品实习生（消费）-【主站】",
+      "company": "快手",
+      "brand": "快手",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1kD1Oc2fLGPt3wNq581rVHLT.png",
+      "company_tags": [
+        "internet",
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://zhaopin.kuaishou.cn#/official/trainee/job-info/33898",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "产品专员/助理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "经济学",
+        "数学类",
+        "统计学",
+        "计算机类"
+      ],
+      "graduation_requirement": "本科及以上学历在读",
+      "major_requirement": "本科及以上学历在读，统计学、数学、经济学、计算机等相关专业优先；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "逻辑思维",
+        "数据分析能力",
+        "SQL",
+        "数据提取",
+        "分析",
+        "问题归因",
+        "产品 sense",
+        "用户视角"
+      ],
+      "posted_at": "2026-12-23T05:03:55",
+      "first_seen_at": "2026-12-23T19:51:03.336695",
+      "last_seen_at": "2026-12-23T19:52:36.552496"
+    },
+    {
+      "id": 1221799,
+      "title": "AI产品实习生（模型训练策略方向） - AI数据与安全",
+      "company": "字节跳动",
+      "brand": "字节跳动",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/33YlcY3exEpJ1aK8WQ2pkJdd.png",
+      "company_tags": [
+        "internet",
+        "unicorn"
+      ],
+      "url": "https://jobs.bytedance.com/campus/position/7722474081216039221/detail",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "AI产品经理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "数学类",
+        "统计学",
+        "人工智能",
+        "计算机科学与技术",
+        "软件工程"
+      ],
+      "graduation_requirement": "日常实习：面向全体在校生，为符合岗位要求的同学提供为期3个月及以上的项目实践机会。\n本科及以上学历在读，计算机科学与技术、人工智能、软件工程、数学、统计学等理工科专业优先；",
+      "major_requirement": "本科及以上学历在读，计算机科学与技术、人工智能、软件工程、数学、统计学等理工科专业优先；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "TPM或中后台产品",
+        "大模型",
+        "系统思维",
+        "抽象能力",
+        "数据生产、评估和处理链路",
+        "跨团队协作",
+        "项目推进力"
+      ],
+      "posted_at": "2026-12-23T04:32:20.808000",
+      "first_seen_at": "2026-12-23T19:16:46.497887",
+      "last_seen_at": "2026-12-23T20:09:04.869660"
+    },
+    {
+      "id": 1223177,
+      "title": "AI产品实习生",
+      "company": "百融智能",
+      "brand": "百融智能",
+      "company_logo_url": "https://www.brgroup.com/favicon.ico",
+      "company_tags": [
+        "internet",
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/social-recruitment/100credit/92460#/job/7dfa1150-3665-4f45-81a7-3c0411564f2b",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "intern",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "AI产品经理",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "计算机类"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "计算机相关专业优先。",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "市场上主流AI产品",
+        "文字功底",
+        "多种办公软件"
+      ],
+      "posted_at": "2026-12-23T03:16:47",
+      "first_seen_at": "2026-12-23T21:09:55.051997",
+      "last_seen_at": "2026-12-23T21:11:18.235613"
+    },
+    {
+      "id": 1222340,
+      "title": "产品实习生(J15344)",
+      "company": "转转集团",
+      "brand": "转转集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3QMr5p2Mp8fN1loDT2ubnZ0.ico",
+      "company_tags": [
+        "unicorn"
+      ],
+      "url": "https://zhuanzhuan2.zhiye.com/intern/detail?jobAdId=dc1b2226-d659-49ff-983b-da4bc210fb6c",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "产品专员/助理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": "2028 年毕业，本科及以上学历在读；有相关实习经历优先；",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2028
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-23T02:48:46",
+      "first_seen_at": "2026-12-23T19:51:07.074258",
+      "last_seen_at": "2026-12-23T19:52:13.235529"
+    },
+    {
+      "id": 1222756,
+      "title": "日常实习-产品实习生-CTO【MJ021097】",
+      "company": "滴滴",
+      "brand": "滴滴",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4wZ2dD3xstX22vT4WA1M8bux.png",
+      "company_tags": [
+        "internet",
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/social-recruitment/didiglobal/6222#/job/ad7b3d81-ac27-467b-8ca3-e4c7efcd228e",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "intern",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "产品专员/助理",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": "1.2027届及之后在校生；",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "逻辑思维",
+        "问题分析",
+        "归类",
+        "决策",
+        "沟通能力"
+      ],
+      "posted_at": "2026-12-23T02:44:30",
+      "first_seen_at": "2026-12-23T20:40:23.450762",
+      "last_seen_at": "2026-12-23T20:41:20.011463"
+    },
+    {
+      "id": 1221903,
+      "title": "APA产品项目实习生",
+      "company": "Momenta",
+      "brand": "Momenta",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/gS5BVCmDJM35auMM17pD6z.png",
+      "company_tags": [
+        "unicorn",
+        "foreign",
+        "ai_startup"
+      ],
+      "url": "https://momenta.jobs.feishu.cn/campus/position/7722442861510478099/detail",
+      "status": "open",
+      "cities": [
+        "苏州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "苏州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "产品专员/助理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": "大四及以上学历",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "AI Agent 相关实践经验",
+        "Cursor、Claude Code、WorkBuddy、Coze、Dify 等至少一种工具或平台",
+        "独立搭建简单的 Agent 或工作流",
+        "Prompt 设计",
+        "工具编排",
+        "知识库或 RAG",
+        "Word、PPT 等办公软件",
+        "英语 CET4 及以上",
+        "英语读、听、写能力"
+      ],
+      "posted_at": "2026-12-23T02:31:48.749000",
+      "first_seen_at": "2026-12-23T19:22:09.825442",
+      "last_seen_at": "2026-12-23T19:23:42.529366"
+    },
+    {
+      "id": 1223047,
+      "title": "产品实习生(J22129)",
+      "company": "长鑫存储",
+      "brand": "长鑫存储",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/41VCqYBfAEf2GNXrZ3RFwqg.png",
+      "company_tags": [
+        "unicorn",
+        "foreign",
+        "listed"
+      ],
+      "url": "https://cxmt.zhiye.com/intern/detail?jobAdId=28fe15a0-d7ca-4f95-ac59-a73bcf0158be",
+      "status": "open",
+      "cities": [
+        "合肥"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "安徽",
+          "city": "合肥"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "AI产品经理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [],
+      "graduation_requirement": "学历要求：本科及以上在读学生；",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "具有AI产品相关工作经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "产品需求分析",
+        "产品需求文档撰写",
+        "原型设计",
+        "大语言模型",
+        "提示工程",
+        "检索增强生成",
+        "Agent",
+        "产品定义",
+        "A/B测试",
+        "漏斗分析"
+      ],
+      "posted_at": "2026-12-23T02:28:04",
+      "first_seen_at": "2026-12-23T20:56:23.270200",
+      "last_seen_at": "2026-12-23T20:57:21.119516"
+    },
+    {
+      "id": 1222343,
+      "title": "主播端产品实习生-【直播】",
+      "company": "快手",
+      "brand": "快手",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1kD1Oc2fLGPt3wNq581rVHLT.png",
+      "company_tags": [
+        "internet",
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://zhaopin.kuaishou.cn#/official/trainee/job-info/33885",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "产品专员/助理",
+      "education_min": null,
+      "years_min": 0.5,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "lt1",
+      "experience_requirement": "有6个月以上互联网B/C端产品实习经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "独立产出产品方案"
+      ],
+      "posted_at": "2026-12-23T00:40:25",
+      "first_seen_at": "2026-12-23T19:51:03.336695",
+      "last_seen_at": "2026-12-23T19:52:14.252271"
+    },
+    {
+      "id": 1221801,
+      "title": "即梦AI产品运营实习生 - 剪映CapCut",
+      "company": "字节跳动",
+      "brand": "字节跳动",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/33YlcY3exEpJ1aK8WQ2pkJdd.png",
+      "company_tags": [
+        "internet",
+        "unicorn"
+      ],
+      "url": "https://jobs.bytedance.com/campus/position/7722413008613591349/detail",
+      "status": "open",
+      "cities": [
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "AI产品经理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": "日常实习：面向全体在校生，为符合岗位要求的同学提供为期3个月及以上的项目实践机会。\n本科及以上学历在读；",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "CLI、MCP、Skill、Agent等概念",
+        "产品及运营基础",
+        "文字表达能力",
+        "将复杂的产品功能转化为通俗易懂的用户指引",
+        "用户同理心",
+        "从用户反馈中理解真实需求，并提炼为可落地的产品方案"
+      ],
+      "posted_at": "2026-12-23T00:28:24.807000",
+      "first_seen_at": "2026-12-23T19:16:46.497887",
+      "last_seen_at": "2026-12-23T20:08:38.050795"
+    },
+    {
+      "id": 1221803,
+      "title": "AI搜索产品（视觉搜索方向）实习生 - TikTok搜索",
+      "company": "字节跳动",
+      "brand": "字节跳动",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/33YlcY3exEpJ1aK8WQ2pkJdd.png",
+      "company_tags": [
+        "internet",
+        "unicorn"
+      ],
+      "url": "https://jobs.bytedance.com/campus/position/7722391863263037701/detail",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "AI产品经理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": "日常实习：面向全体在校生，为符合岗位要求的同学提供为期3个月及以上的项目实践机会。",
+      "major_requirement": "本科及以上学历在读，专业不限；",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "复杂产品容器或系统设计经验",
+        "用户需求抽象与产品结构化能力",
+        "主流大模型的能力优劣与适用边界",
+        "基础增长策略思维",
+        "沟通与协同能力"
+      ],
+      "posted_at": "2026-12-22T23:05:21.815000",
+      "first_seen_at": "2026-12-23T19:16:46.497887",
+      "last_seen_at": "2026-12-23T20:07:26.881639"
+    },
+    {
+      "id": 1221806,
+      "title": "账号安全策略产品实习生 - TikTok",
+      "company": "字节跳动",
+      "brand": "字节跳动",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/33YlcY3exEpJ1aK8WQ2pkJdd.png",
+      "company_tags": [
+        "internet",
+        "unicorn"
+      ],
+      "url": "https://jobs.bytedance.com/campus/position/7722390198810069301/detail",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "数据产品经理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "计算机类"
+      ],
+      "graduation_requirement": "日常实习：面向全体在校生，为符合岗位要求的同学提供为期3个月及以上的项目实践机会。",
+      "major_requirement": "计算机相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "英语听写能力",
+        "沟通能力",
+        "逻辑分析",
+        "策略推演能力"
+      ],
+      "posted_at": "2026-12-22T23:00:59.984000",
+      "first_seen_at": "2026-12-23T19:16:46.497887",
+      "last_seen_at": "2026-12-23T20:07:33.979540"
+    },
+    {
+      "id": 1221809,
+      "title": "AI产品运营实习生 - TikTok直播",
+      "company": "字节跳动",
+      "brand": "字节跳动",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/33YlcY3exEpJ1aK8WQ2pkJdd.png",
+      "company_tags": [
+        "internet",
+        "unicorn"
+      ],
+      "url": "https://jobs.bytedance.com/campus/position/7722387913896462645/detail",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "哲学",
+        "英语",
+        "统计学",
+        "计算机类"
+      ],
+      "graduation_requirement": "日常实习：面向全体在校生，为符合岗位要求的同学提供为期3个月及以上的项目实践机会。\n本科及以上学历在读",
+      "major_requirement": "本科及以上学历在读，计算机、英语、哲学、统计学相关专业优先；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "英语听写能力",
+        "基础的大模型训练原理",
+        "数据分析能力",
+        "逻辑思维能力",
+        "直播内容和玩法",
+        "复杂Prompt",
+        "RCA根本原因分析"
+      ],
+      "posted_at": "2026-12-22T22:51:19.954000",
+      "first_seen_at": "2026-12-23T19:16:46.497887",
+      "last_seen_at": "2026-12-23T19:20:45.443809"
+    },
+    {
+      "id": 1222938,
+      "title": "美团IM产品实习生（售后Agent方向）",
+      "company": "美团",
+      "brand": "美团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3cAZJK1BQ1LPpEMFi4eaXWh.png",
+      "company_tags": [
+        "internet",
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=5015565952",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "产品专员/助理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "电子信息类",
+        "计算机类"
+      ],
+      "graduation_requirement": "2028届毕业，本科及以上学历，计算机、电子信息、通讯等相关背景专业优先，坐标北京，每周出勤4-5天，连续实习6个月以上。",
+      "major_requirement": "计算机、电子信息、通讯等相关背景专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2028
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "沟通和理解能力",
+        "AI工具",
+        "AI coding",
+        "数据分析",
+        "文档撰写能力",
+        "SQL等工具",
+        "产品经理日常工作工具"
+      ],
+      "posted_at": "2026-12-22T18:25:22",
+      "first_seen_at": "2026-12-23T20:51:02.061298",
+      "last_seen_at": "2026-12-23T20:52:31.409040"
+    },
+    {
+      "id": 1222882,
+      "title": "增长产品实习生",
+      "company": "网易",
+      "brand": "网易",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/MDkQE2BqUzZ1hTvsK1QRk8p.png",
+      "company_tags": [
+        "internet",
+        "listed"
+      ],
+      "url": "https://hr.163.com/job-detail.html?id=80618",
+      "status": "open",
+      "cities": [
+        "广州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "产品专员/助理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": "本科及以上在读，2027 届及以后，实习时间不少于 3 个月，每周到岗不少于 4 天",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "lt1",
+      "experience_requirement": "0-3年",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "渠道、转化、留存等基础概念",
+        "基础数据分析能力",
+        "Excel、BI或AI工具",
+        "大模型的能力与边界",
+        "使用AI工具提效的实践"
+      ],
+      "posted_at": "2026-12-22T18:06:23",
+      "first_seen_at": "2026-12-23T20:49:05.492863",
+      "last_seen_at": "2026-12-23T20:50:17.032269"
+    },
+    {
+      "id": 1222795,
+      "title": "电商直播私域用户产品经理实习生",
+      "company": "小红书",
+      "brand": "小红书",
+      "company_logo_url": null,
+      "company_tags": [
+        "unicorn"
+      ],
+      "url": "https://job.xiaohongshu.com/campus/position/23485",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "电商产品经理",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "计算机类",
+        "设计学类"
+      ],
+      "graduation_requirement": "28年及以后毕业，每周可到岗5天，能全勤者优先，实习期至少6个月",
+      "major_requirement": "计算机、设计等相关专业优先；需要会基础SQL数据分析能力",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2028
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "用户产品Sense",
+        "界面设计",
+        "人机交互",
+        "电商平台",
+        "基础SQL数据分析能力"
+      ],
+      "posted_at": "2026-12-22T16:00:00",
+      "first_seen_at": "2026-12-23T20:42:41.704143",
+      "last_seen_at": "2026-12-23T20:44:28.428377"
+    },
+    {
+      "id": 1222204,
+      "title": "贴吧主端AI产品经理实习生（J108100）",
+      "company": "百度",
+      "brand": "百度",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/kmj3A3Y0D8x2JXwAWICwNE.png",
+      "company_tags": [
+        "internet",
+        "listed"
+      ],
+      "url": "https://talent.baidu.com/jobs/detail/INTERN/cdd21138-6569-4e20-b2b5-f0fa8f9b3a03",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "AI产品经理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "数学类",
+        "统计学类",
+        "计算机类"
+      ],
+      "graduation_requirement": "本科及以上在读",
+      "major_requirement": "计算机、统计、数学、经济金融等相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "需求分析",
+        "方案规划",
+        "原型设计",
+        "需求文档撰写",
+        "数据分析",
+        "数据分析基本方法",
+        "产品设计工具",
+        "办公软件",
+        "AB测试原理",
+        "主流AI工具",
+        "Prompt能力"
+      ],
+      "posted_at": "2026-12-22T16:00:00",
+      "first_seen_at": "2026-12-23T19:43:17.559933",
+      "last_seen_at": "2026-12-23T19:47:01.250509"
+    },
+    {
+      "id": 1222202,
+      "title": "AI产品经理实习生-健康行业（J108103）",
+      "company": "百度",
+      "brand": "百度",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/kmj3A3Y0D8x2JXwAWICwNE.png",
+      "company_tags": [
+        "internet",
+        "listed"
+      ],
+      "url": "https://talent.baidu.com/jobs/detail/INTERN/b7a92133-dfd1-43b5-94d0-995c7bb38663",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "AI产品经理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "心理学",
+        "统计学",
+        "计算机类",
+        "医学"
+      ],
+      "graduation_requirement": "本科及以上在读学生，专业不限，计算机、医学、心理学、统计学等相关专业优先",
+      "major_requirement": "专业不限，计算机、医学、心理学、统计学等相关专业优先",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "需求分析",
+        "功能设计",
+        "PRD撰写",
+        "交互方案梳理",
+        "用户调研",
+        "竞品分析",
+        "Claude Code、Cursor、Codex 等 AI 编程工具",
+        "数据分析",
+        "各类大模型和AI应用",
+        "产品体验好坏的判断"
+      ],
+      "posted_at": "2026-12-22T16:00:00",
+      "first_seen_at": "2026-12-23T19:43:17.559933",
+      "last_seen_at": "2026-12-23T19:46:41.100924"
+    },
     {
       "id": 1220929,
       "title": "日常实习-数据产品实习生-云平台事业群【MJ021095】",
@@ -65,7 +1178,7 @@
       ],
       "posted_at": "2026-12-22T13:23:22",
       "first_seen_at": "2026-12-22T20:44:22.476238",
-      "last_seen_at": "2026-12-22T20:45:36.931821"
+      "last_seen_at": "2026-12-23T20:40:23.450762"
     },
     {
       "id": 1219688,
@@ -121,7 +1234,7 @@
       ],
       "posted_at": "2026-12-22T06:28:57",
       "first_seen_at": "2026-12-22T19:06:59.087338",
-      "last_seen_at": "2026-12-22T19:08:21.337443"
+      "last_seen_at": "2026-12-23T19:51:03.336695"
     },
     {
       "id": 1220874,
@@ -175,7 +1288,7 @@
       ],
       "posted_at": "2026-12-22T04:13:14",
       "first_seen_at": "2026-12-22T20:39:08.394436",
-      "last_seen_at": "2026-12-22T20:40:18.579249"
+      "last_seen_at": "2026-12-23T21:02:22.736918"
     },
     {
       "id": 1220875,
@@ -242,7 +1355,7 @@
       ],
       "posted_at": "2026-12-22T04:11:01",
       "first_seen_at": "2026-12-22T20:39:08.394436",
-      "last_seen_at": "2026-12-22T20:40:50.645003"
+      "last_seen_at": "2026-12-23T21:02:22.736918"
     },
     {
       "id": 1220932,
@@ -292,7 +1405,7 @@
       ],
       "posted_at": "2026-12-22T03:25:02",
       "first_seen_at": "2026-12-22T20:44:22.476238",
-      "last_seen_at": "2026-12-22T20:45:19.914431"
+      "last_seen_at": "2026-12-23T20:40:23.450762"
     },
     {
       "id": 1220933,
@@ -343,72 +1456,7 @@
       ],
       "posted_at": "2026-12-22T03:10:45",
       "first_seen_at": "2026-12-22T20:44:22.476238",
-      "last_seen_at": "2026-12-22T20:45:08.216870"
-    },
-    {
-      "id": 1219811,
-      "title": "策略产品实习生 - AI数据与安全",
-      "company": "字节跳动",
-      "brand": "字节跳动",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/33YlcY3exEpJ1aK8WQ2pkJdd.png",
-      "company_tags": [
-        "internet",
-        "unicorn"
-      ],
-      "url": "https://jobs.bytedance.com/campus/position/7722079053046876421/detail",
-      "status": "open",
-      "cities": [
-        "北京",
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        },
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "产品",
-      "subcategory": "产品经理",
-      "category_l3": "AI产品经理",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "艺术设计学"
-      ],
-      "graduation_requirement": "日常实习：面向全体在校生，为符合岗位要求的同学提供为期3个月及以上的项目实践机会。\n本科及以上学历在读，理工科专业，或艺术设计等相关专业优先；",
-      "major_requirement": "本科及以上学历在读，理工科专业，或艺术设计等相关专业优先；",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "数据处理或编程经验",
-        "英文阅读和书写能力",
-        "Python",
-        "SQL",
-        "LLM",
-        "VLM"
-      ],
-      "posted_at": "2026-12-22T02:50:38.767000",
-      "first_seen_at": "2026-12-22T19:12:42.090862",
-      "last_seen_at": "2026-12-22T19:58:34.499260"
+      "last_seen_at": "2026-12-23T20:40:23.450762"
     },
     {
       "id": 1220733,
@@ -463,62 +1511,7 @@
       ],
       "posted_at": "2026-12-22T02:02:03",
       "first_seen_at": "2026-12-22T20:27:18.934545",
-      "last_seen_at": "2026-12-22T20:37:10.867789"
-    },
-    {
-      "id": 1219814,
-      "title": "用户产品实习生（用户体验与AI创作工具） - TikTok",
-      "company": "字节跳动",
-      "brand": "字节跳动",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/33YlcY3exEpJ1aK8WQ2pkJdd.png",
-      "company_tags": [
-        "internet",
-        "unicorn"
-      ],
-      "url": "https://jobs.bytedance.com/campus/position/7722059047851804981/detail",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "产品",
-      "subcategory": "产品经理",
-      "category_l3": "产品专员/助理",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [],
-      "graduation_requirement": "日常实习：面向全体在校生，为符合岗位要求的同学提供为期3个月及以上的项目实践机会。\n本科及以上学历在读，专业不限",
-      "major_requirement": "本科及以上学历在读，专业不限",
-      "major_status": "unrestricted",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "逻辑思考和表达能力",
-        "基础数据分析能力",
-        "Excel/Sheets等工具",
-        "英语阅读和书面沟通能力"
-      ],
-      "posted_at": "2026-12-22T01:37:17.539000",
-      "first_seen_at": "2026-12-22T19:12:42.090862",
-      "last_seen_at": "2026-12-22T19:58:37.101838"
+      "last_seen_at": "2026-12-23T20:51:02.061298"
     },
     {
       "id": 1219692,
@@ -580,7 +1573,7 @@
       ],
       "posted_at": "2026-12-22T01:07:19",
       "first_seen_at": "2026-12-22T19:06:59.087338",
-      "last_seen_at": "2026-12-22T19:08:59.789287"
+      "last_seen_at": "2026-12-23T19:51:03.336695"
     },
     {
       "id": 1219693,
@@ -639,7 +1632,7 @@
       ],
       "posted_at": "2026-12-22T01:06:44",
       "first_seen_at": "2026-12-22T19:06:59.087338",
-      "last_seen_at": "2026-12-22T19:08:33.522373"
+      "last_seen_at": "2026-12-23T19:51:03.336695"
     },
     {
       "id": 1221225,
@@ -692,70 +1685,7 @@
       ],
       "posted_at": "2026-12-22T00:50:27",
       "first_seen_at": "2026-12-22T21:13:27.226419",
-      "last_seen_at": "2026-12-22T21:14:46.936533"
-    },
-    {
-      "id": 1219825,
-      "title": "风控安全产品实习生 - 飞书&豆包工作",
-      "company": "字节跳动",
-      "brand": "字节跳动",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/33YlcY3exEpJ1aK8WQ2pkJdd.png",
-      "company_tags": [
-        "internet",
-        "unicorn"
-      ],
-      "url": "https://jobs.bytedance.com/campus/position/7721964186330302773/detail",
-      "status": "open",
-      "cities": [
-        "深圳"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "深圳"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "产品",
-      "subcategory": "产品经理",
-      "category_l3": "产品经理",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [],
-      "graduation_requirement": "日常实习：面向全体在校生，为符合岗位要求的同学提供为期3个月及以上的项目实践机会。\n本科及以上学历在读；",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "安全意识",
-        "业务风险判断力",
-        "基础技术能力",
-        "逻辑判断",
-        "数据分析",
-        "业务模型构建能力",
-        "文案",
-        "沟通能力",
-        "跨团队协作",
-        "黑产链条和作弊手段",
-        "飞书全套应用",
-        "To B安全业务特性"
-      ],
-      "posted_at": "2026-12-21T19:26:37.878000",
-      "first_seen_at": "2026-12-22T19:12:42.090862",
-      "last_seen_at": "2026-12-22T19:16:28.301636"
+      "last_seen_at": "2026-12-23T21:09:25.775992"
     },
     {
       "id": 1220641,
@@ -813,7 +1743,7 @@
       ],
       "posted_at": "2026-12-21T16:00:00",
       "first_seen_at": "2026-12-22T20:21:01.748749",
-      "last_seen_at": "2026-12-22T20:47:41.879692"
+      "last_seen_at": "2026-12-23T19:43:17.559933"
     },
     {
       "id": 1218611,
@@ -869,7 +1799,7 @@
       ],
       "posted_at": "2026-12-21T08:04:34",
       "first_seen_at": "2026-12-21T20:40:41.637547",
-      "last_seen_at": "2026-12-22T20:44:22.476238"
+      "last_seen_at": "2026-12-23T20:40:23.450762"
     },
     {
       "id": 1218592,
@@ -914,7 +1844,7 @@
       "skills": [],
       "posted_at": "2026-12-21T07:25:15",
       "first_seen_at": "2026-12-21T20:40:41.637547",
-      "last_seen_at": "2026-12-22T20:44:22.476238"
+      "last_seen_at": "2026-12-23T20:40:23.450762"
     },
     {
       "id": 1218403,
@@ -973,80 +1903,7 @@
       ],
       "posted_at": "2026-12-21T07:17:03",
       "first_seen_at": "2026-12-21T20:18:39.348530",
-      "last_seen_at": "2026-12-22T20:33:31.332012"
-    },
-    {
-      "id": 1218612,
-      "title": "日常实习-产品运营实习生-能源事业群【MJ021076】",
-      "company": "滴滴",
-      "brand": "滴滴",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4wZ2dD3xstX22vT4WA1M8bux.png",
-      "company_tags": [
-        "internet",
-        "unicorn",
-        "listed"
-      ],
-      "url": "https://app.mokahr.com/social-recruitment/didiglobal/6222#/job/d333d0ab-0559-43c4-996e-2bef09d5b44a",
-      "status": "open",
-      "cities": [
-        "杭州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "浙江",
-          "city": "杭州"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "产品",
-      "subcategory": "产品经理",
-      "category_l3": "产品专员/助理",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "计算机类",
-        "管理学",
-        "产品设计"
-      ],
-      "graduation_requirement": "2027届及以后在校生；",
-      "major_requirement": "本科或研究生在读，产品、商科、计算机、数据等相关专业优先；",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "C端产品设计",
-        "产品运营",
-        "AI工具",
-        "信息整理",
-        "需求分析",
-        "需求文档撰写",
-        "方案初稿",
-        "人工校验、修正AI产出内容",
-        "沟通协调能力",
-        "跨团队协作",
-        "对接渠道方",
-        "跟进反馈与问题闭环",
-        "需求调研整理",
-        "竞品信息归纳",
-        "原型/方案初稿产出"
-      ],
-      "posted_at": "2026-12-21T06:50:19",
-      "first_seen_at": "2026-12-21T20:40:41.637547",
-      "last_seen_at": "2026-12-22T20:44:22.476238"
+      "last_seen_at": "2026-12-23T20:51:26.430353"
     },
     {
       "id": 1219167,
@@ -1102,63 +1959,7 @@
       ],
       "posted_at": "2026-12-21T05:47:42",
       "first_seen_at": "2026-12-21T21:16:36.108498",
-      "last_seen_at": "2026-12-22T21:10:14.279427"
-    },
-    {
-      "id": 1218512,
-      "title": "快影策略产品经理实习生-【主站】",
-      "company": "快手",
-      "brand": "快手",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1kD1Oc2fLGPt3wNq581rVHLT.png",
-      "company_tags": [
-        "internet",
-        "unicorn",
-        "listed"
-      ],
-      "url": "https://zhaopin.kuaishou.cn#/official/trainee/job-info/33851",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "产品",
-      "subcategory": "产品经理",
-      "category_l3": "产品专员/助理",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "统计学",
-        "计算机类"
-      ],
-      "graduation_requirement": "本/硕在读，大三、研二优先，计算机、数据挖掘、统计学等相关专业优先；",
-      "major_requirement": "计算机、数据挖掘、统计学等相关专业优先；",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "数据分析能力"
-      ],
-      "posted_at": "2026-12-21T03:14:02",
-      "first_seen_at": "2026-12-21T20:35:14.272639",
-      "last_seen_at": "2026-12-22T19:06:59.087338"
+      "last_seen_at": "2026-12-23T21:05:28.890742"
     },
     {
       "id": 1219185,
@@ -1214,238 +2015,7 @@
       ],
       "posted_at": "2026-12-21T01:55:16",
       "first_seen_at": "2026-12-21T21:23:04.321486",
-      "last_seen_at": "2026-12-22T21:26:22.853063"
-    },
-    {
-      "id": 1218513,
-      "title": "用户产品实习生 -【商业化】",
-      "company": "快手",
-      "brand": "快手",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1kD1Oc2fLGPt3wNq581rVHLT.png",
-      "company_tags": [
-        "internet",
-        "unicorn",
-        "listed"
-      ],
-      "url": "https://zhaopin.kuaishou.cn#/official/trainee/job-info/33845",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "产品",
-      "subcategory": "产品经理",
-      "category_l3": "产品专员/助理",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [],
-      "graduation_requirement": "本科及以上学历的在校生，27届优先，能够稳定实习3个月以上，每周到岗4-5天；",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "具备产品、运营、或数据分析相关实习经历，或有独立完成的小项目经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "漏斗转化和关键指标",
-        "快速发现问题并拆解分析",
-        "将模糊的需求转化为明确的假设和可验证的方案",
-        "撰写清晰且具有逻辑性的文档"
-      ],
-      "posted_at": "2026-12-21T01:42:31",
-      "first_seen_at": "2026-12-21T20:35:14.272639",
-      "last_seen_at": "2026-12-22T19:06:59.087338"
-    },
-    {
-      "id": 1217450,
-      "title": "达人营销产品实习生 - TikTok生活服务",
-      "company": "字节跳动",
-      "brand": "字节跳动",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/33YlcY3exEpJ1aK8WQ2pkJdd.png",
-      "company_tags": [
-        "internet",
-        "unicorn"
-      ],
-      "url": "https://jobs.bytedance.com/campus/position/7721670562250197253/detail",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "产品",
-      "subcategory": "产品经理",
-      "category_l3": "产品专员/助理",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [],
-      "graduation_requirement": "日常实习：面向全体在校生，为符合岗位要求的同学提供为期3个月及以上的项目实践机会。\n本科及以上学历在读；",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "英语可以作为工作语言使用",
-        "产品研发团队工作流程",
-        "生活服务行业",
-        "知识检索"
-      ],
-      "posted_at": "2026-12-21T00:27:27.474000",
-      "first_seen_at": "2026-12-21T19:10:16.289244",
-      "last_seen_at": "2026-12-22T19:12:42.090862"
-    },
-    {
-      "id": 1217451,
-      "title": "激励增长产品实习生 - TikTok用户增长",
-      "company": "字节跳动",
-      "brand": "字节跳动",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/33YlcY3exEpJ1aK8WQ2pkJdd.png",
-      "company_tags": [
-        "internet",
-        "unicorn"
-      ],
-      "url": "https://jobs.bytedance.com/campus/position/7721659705556666629/detail",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "产品",
-      "subcategory": "产品经理",
-      "category_l3": "产品专员/助理",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [],
-      "graduation_requirement": "日常实习：面向全体在校生，为符合岗位要求的同学提供为期3个月及以上的项目实践机会。",
-      "major_requirement": "本科及以上学历在读，专业不限",
-      "major_status": "unrestricted",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "英文读写能力"
-      ],
-      "posted_at": "2026-12-20T23:46:10.913000",
-      "first_seen_at": "2026-12-21T19:10:16.289244",
-      "last_seen_at": "2026-12-22T19:12:42.090862"
-    },
-    {
-      "id": 1217887,
-      "title": "产品经理实习生（AI + 城市空间设计方向）",
-      "company": "商汤科技",
-      "brand": "商汤科技",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2BdMVe1s4OJ02SOtvXLAEZD.png",
-      "company_tags": [
-        "unicorn",
-        "listed"
-      ],
-      "url": "https://sensetime.jobs.feishu.cn/edu/position/7721639815209437490/detail",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "产品",
-      "subcategory": "产品经理",
-      "category_l3": "AI产品经理",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "地理信息科学",
-        "计算机类",
-        "建筑学",
-        "城乡规划",
-        "风景园林"
-      ],
-      "graduation_requirement": "本科及以上在校生，城乡规划、建筑学、风景园林、地理信息科学、数字媒体、交互设计、计算机等相关专业优先。",
-      "major_requirement": "城乡规划、建筑学、风景园林、地理信息科学、数字媒体、交互设计、计算机等相关专业优先。",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "ChatGPT、Claude、Gemini、Cursor、Codex 等产品",
-        "大语言模型及 AI Agent",
-        "产品思维",
-        "逻辑分析能力",
-        "空间理解能力",
-        "审美能力",
-        "交互设计意识",
-        "Figma、Axure 等原型工具",
-        "AI 编程工具快速搭建可交互的产品原型"
-      ],
-      "posted_at": "2026-12-20T22:30:11.187000",
-      "first_seen_at": "2026-12-21T19:29:31.321646",
-      "last_seen_at": "2026-12-22T19:27:33.211521"
+      "last_seen_at": "2026-12-23T21:28:22.996818"
     },
     {
       "id": 1217684,
@@ -1506,7 +2076,7 @@
       ],
       "posted_at": "2026-12-20T21:41:35.054000",
       "first_seen_at": "2026-12-21T19:21:31.653742",
-      "last_seen_at": "2026-12-22T19:19:09.584974"
+      "last_seen_at": "2026-12-23T19:21:24.049789"
     },
     {
       "id": 1217240,
@@ -1561,7 +2131,7 @@
       ],
       "posted_at": "2026-12-20T19:22:59.092000",
       "first_seen_at": "2026-12-21T19:02:23.627850",
-      "last_seen_at": "2026-12-22T19:02:29.962098"
+      "last_seen_at": "2026-12-23T19:02:20.185089"
     },
     {
       "id": 1219262,
@@ -1610,7 +2180,7 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T21:10:24.338895",
-      "last_seen_at": "2026-12-22T20:59:12.830850"
+      "last_seen_at": "2026-12-23T20:38:47.441979"
     },
     {
       "id": 1219261,
@@ -1660,7 +2230,7 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T21:10:24.338895",
-      "last_seen_at": "2026-12-22T20:59:12.830850"
+      "last_seen_at": "2026-12-23T20:38:47.441979"
     },
     {
       "id": 1219260,
@@ -1712,7 +2282,7 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T21:10:24.338895",
-      "last_seen_at": "2026-12-22T20:59:12.830850"
+      "last_seen_at": "2026-12-23T20:38:47.441979"
     },
     {
       "id": 1219259,
@@ -1763,7 +2333,7 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T21:10:24.338895",
-      "last_seen_at": "2026-12-22T20:59:12.830850"
+      "last_seen_at": "2026-12-23T20:38:47.441979"
     },
     {
       "id": 1219258,
@@ -1818,7 +2388,7 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T21:10:24.338895",
-      "last_seen_at": "2026-12-22T20:59:12.830850"
+      "last_seen_at": "2026-12-23T20:38:47.441979"
     },
     {
       "id": 1219257,
@@ -1870,7 +2440,7 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T21:10:24.338895",
-      "last_seen_at": "2026-12-22T20:59:12.830850"
+      "last_seen_at": "2026-12-23T20:38:47.441979"
     },
     {
       "id": 1218756,
@@ -1919,7 +2489,7 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T20:51:04.048827",
-      "last_seen_at": "2026-12-22T21:10:24.307067"
+      "last_seen_at": "2026-12-23T20:18:51.410534"
     },
     {
       "id": 1218652,
@@ -1968,7 +2538,7 @@
       "skills": [],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T20:44:42.558386",
-      "last_seen_at": "2026-12-22T19:23:05.868046"
+      "last_seen_at": "2026-12-23T20:42:41.704143"
     },
     {
       "id": 1218392,
@@ -2038,7 +2608,7 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T20:14:58.562681",
-      "last_seen_at": "2026-12-22T20:21:01.748749"
+      "last_seen_at": "2026-12-23T19:43:17.559933"
     },
     {
       "id": 1218391,
@@ -2092,61 +2662,7 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T20:14:58.562681",
-      "last_seen_at": "2026-12-22T20:21:01.748749"
-    },
-    {
-      "id": 1218388,
-      "title": "评测标注平台产品实习生（J107482）",
-      "company": "百度",
-      "brand": "百度",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/kmj3A3Y0D8x2JXwAWICwNE.png",
-      "company_tags": [
-        "internet",
-        "listed"
-      ],
-      "url": "https://talent.baidu.com/jobs/detail/INTERN/6b4aa186-2872-4696-9277-0c5580ed4411",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "产品",
-      "subcategory": "产品经理",
-      "category_l3": "AI产品经理",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "人工智能",
-        "医学",
-        "信息管理与信息系统"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "本科及以上学历，医学、人工智能、信息管理等相关专业优先",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-12-20T16:00:00",
-      "first_seen_at": "2026-12-21T20:14:58.562681",
-      "last_seen_at": "2026-12-22T20:21:01.748749"
+      "last_seen_at": "2026-12-23T19:43:17.559933"
     },
     {
       "id": 1216015,
@@ -2199,7 +2715,7 @@
       ],
       "posted_at": "2026-12-18T06:21:54",
       "first_seen_at": "2026-12-18T20:28:45.790455",
-      "last_seen_at": "2026-12-22T20:28:21.914421"
+      "last_seen_at": "2026-12-23T20:01:01.116148"
     },
     {
       "id": 1216394,
@@ -2255,7 +2771,7 @@
       ],
       "posted_at": "2026-12-18T02:45:56",
       "first_seen_at": "2026-12-18T21:02:37.472920",
-      "last_seen_at": "2026-12-22T20:59:04.389007"
+      "last_seen_at": "2026-12-23T20:54:55.520047"
     },
     {
       "id": 1215556,
@@ -2308,7 +2824,7 @@
       "skills": [],
       "posted_at": "2026-12-18T00:01:54.333000",
       "first_seen_at": "2026-12-18T19:29:22.141033",
-      "last_seen_at": "2026-12-22T19:27:33.211521"
+      "last_seen_at": "2026-12-23T19:29:34.272811"
     },
     {
       "id": 1215348,
@@ -2372,7 +2888,7 @@
       ],
       "posted_at": "2026-12-17T19:32:55.076000",
       "first_seen_at": "2026-12-18T19:21:04.443503",
-      "last_seen_at": "2026-12-22T19:19:09.584974"
+      "last_seen_at": "2026-12-23T19:21:24.049789"
     },
     {
       "id": 1215349,
@@ -2427,7 +2943,7 @@
       "skills": [],
       "posted_at": "2026-12-17T19:23:33.865000",
       "first_seen_at": "2026-12-18T19:21:04.443503",
-      "last_seen_at": "2026-12-22T19:19:09.584974"
+      "last_seen_at": "2026-12-23T19:21:24.049789"
     },
     {
       "id": 1215557,
@@ -2491,7 +3007,7 @@
       ],
       "posted_at": "2026-12-17T18:51:56.661000",
       "first_seen_at": "2026-12-18T19:29:22.141033",
-      "last_seen_at": "2026-12-22T19:27:33.211521"
+      "last_seen_at": "2026-12-23T19:29:34.272811"
     },
     {
       "id": 1215645,
@@ -2547,7 +3063,7 @@
       ],
       "posted_at": "2026-12-17T18:38:55",
       "first_seen_at": "2026-12-18T19:37:17.061136",
-      "last_seen_at": "2026-12-22T20:27:18.934545"
+      "last_seen_at": "2026-12-23T20:51:02.061298"
     },
     {
       "id": 1215350,
@@ -2604,7 +3120,7 @@
       ],
       "posted_at": "2026-12-17T18:21:25.985000",
       "first_seen_at": "2026-12-18T19:21:04.443503",
-      "last_seen_at": "2026-12-22T21:12:14.397206"
+      "last_seen_at": "2026-12-23T19:21:24.049789"
     },
     {
       "id": 1215647,
@@ -2666,7 +3182,7 @@
       ],
       "posted_at": "2026-12-17T18:17:38",
       "first_seen_at": "2026-12-18T19:37:17.061136",
-      "last_seen_at": "2026-12-22T20:27:18.934545"
+      "last_seen_at": "2026-12-23T20:51:02.061298"
     },
     {
       "id": 1216131,
@@ -2717,7 +3233,7 @@
       ],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T20:45:14.474968",
-      "last_seen_at": "2026-12-22T19:23:05.868046"
+      "last_seen_at": "2026-12-23T20:42:41.704143"
     },
     {
       "id": 1214806,
@@ -2778,7 +3294,7 @@
       ],
       "posted_at": "2026-12-17T05:57:55",
       "first_seen_at": "2026-12-17T21:10:25.015669",
-      "last_seen_at": "2026-12-22T21:13:27.226419"
+      "last_seen_at": "2026-12-23T21:09:25.775992"
     },
     {
       "id": 1214270,
@@ -2837,7 +3353,7 @@
       ],
       "posted_at": "2026-12-17T02:16:18",
       "first_seen_at": "2026-12-17T20:02:41.278400",
-      "last_seen_at": "2026-12-22T20:27:00.078613"
+      "last_seen_at": "2026-12-23T20:44:35.180098"
     },
     {
       "id": 1213718,
@@ -2901,7 +3417,7 @@
       ],
       "posted_at": "2026-12-17T01:01:52",
       "first_seen_at": "2026-12-17T19:24:21.031449",
-      "last_seen_at": "2026-12-22T19:46:44.663165"
+      "last_seen_at": "2026-12-23T19:46:23.093935"
     },
     {
       "id": 1214692,
@@ -2968,62 +3484,7 @@
       ],
       "posted_at": "2026-12-16T16:00:00",
       "first_seen_at": "2026-12-17T20:55:06.774437",
-      "last_seen_at": "2026-12-22T19:23:05.868046"
-    },
-    {
-      "id": 1213934,
-      "title": "DuMate企业版产品运营实习生（J108006）",
-      "company": "百度",
-      "brand": "百度",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/kmj3A3Y0D8x2JXwAWICwNE.png",
-      "company_tags": [
-        "internet",
-        "listed"
-      ],
-      "url": "https://talent.baidu.com/jobs/detail/INTERN/f76d7ce8-48f4-43ec-8889-3aff08932836",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "产品",
-      "subcategory": "产品经理",
-      "category_l3": "产品专员/助理",
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [],
-      "graduation_requirement": "硕士及以上学历在读",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "AI Agent 产品",
-        "PPT",
-        "Excel",
-        "数据清洗与分析"
-      ],
-      "posted_at": "2026-12-16T16:00:00",
-      "first_seen_at": "2026-12-17T19:32:20.928280",
-      "last_seen_at": "2026-12-22T20:21:01.748749"
+      "last_seen_at": "2026-12-23T20:42:41.704143"
     },
     {
       "id": 1211551,
@@ -3077,7 +3538,7 @@
       ],
       "posted_at": "2026-12-15T19:27:44.247000",
       "first_seen_at": "2026-12-16T19:29:18.016442",
-      "last_seen_at": "2026-12-22T19:29:32.277216"
+      "last_seen_at": "2026-12-23T19:31:30.525498"
     },
     {
       "id": 1210800,
@@ -3137,7 +3598,7 @@
       ],
       "posted_at": "2026-12-15T08:39:04",
       "first_seen_at": "2026-12-15T21:46:46.099290",
-      "last_seen_at": "2026-12-22T21:43:51.770107"
+      "last_seen_at": "2026-12-23T21:46:41.091081"
     },
     {
       "id": 1209657,
@@ -3205,7 +3666,7 @@
       ],
       "posted_at": "2026-12-15T06:10:28",
       "first_seen_at": "2026-12-15T19:56:25.817618",
-      "last_seen_at": "2026-12-22T19:53:06.497952"
+      "last_seen_at": "2026-12-23T19:50:28.934693"
     },
     {
       "id": 1210441,
@@ -3263,7 +3724,7 @@
       ],
       "posted_at": "2026-12-15T02:14:45",
       "first_seen_at": "2026-12-15T20:59:10.965720",
-      "last_seen_at": "2026-12-22T20:44:22.549964"
+      "last_seen_at": "2026-12-23T20:34:22.850241"
     },
     {
       "id": 1208827,
@@ -3334,7 +3795,7 @@
       ],
       "posted_at": "2026-12-14T21:15:12.647000",
       "first_seen_at": "2026-12-15T19:12:29.820189",
-      "last_seen_at": "2026-12-22T19:12:42.090862"
+      "last_seen_at": "2026-12-23T19:16:46.497887"
     },
     {
       "id": 1207535,
@@ -3390,7 +3851,7 @@
       ],
       "posted_at": "2026-12-14T10:43:11",
       "first_seen_at": "2026-12-14T20:43:14.073079",
-      "last_seen_at": "2026-12-22T20:48:45.613172"
+      "last_seen_at": "2026-12-23T20:44:20.169220"
     },
     {
       "id": 1206897,
@@ -3448,7 +3909,7 @@
       ],
       "posted_at": "2026-12-14T10:43:11",
       "first_seen_at": "2026-12-14T19:24:41.569812",
-      "last_seen_at": "2026-12-22T19:17:29.464226"
+      "last_seen_at": "2026-12-23T19:17:29.764370"
     },
     {
       "id": 1206731,
@@ -3503,7 +3964,7 @@
       ],
       "posted_at": "2026-12-14T10:24:25",
       "first_seen_at": "2026-12-14T19:22:09.318524",
-      "last_seen_at": "2026-12-22T19:22:56.294397"
+      "last_seen_at": "2026-12-23T19:23:09.208234"
     },
     {
       "id": 1206974,
@@ -3563,7 +4024,7 @@
       ],
       "posted_at": "2026-12-14T04:37:31",
       "first_seen_at": "2026-12-14T19:34:57.416833",
-      "last_seen_at": "2026-12-22T20:28:21.914421"
+      "last_seen_at": "2026-12-23T20:01:01.116148"
     },
     {
       "id": 1206619,
@@ -3627,7 +4088,7 @@
       ],
       "posted_at": "2026-12-14T03:03:03.846000",
       "first_seen_at": "2026-12-14T19:19:35.940417",
-      "last_seen_at": "2026-12-22T19:19:09.584974"
+      "last_seen_at": "2026-12-23T19:21:24.049789"
     },
     {
       "id": 1206525,
@@ -3691,7 +4152,7 @@
       ],
       "posted_at": "2026-12-14T02:06:32.775000",
       "first_seen_at": "2026-12-14T19:15:38.790196",
-      "last_seen_at": "2026-12-22T19:12:42.090862"
+      "last_seen_at": "2026-12-23T19:16:46.497887"
     },
     {
       "id": 1206386,
@@ -3744,7 +4205,7 @@
       ],
       "posted_at": "2026-12-13T18:55:42.353000",
       "first_seen_at": "2026-12-14T19:13:26.946951",
-      "last_seen_at": "2026-12-22T19:13:40.536941"
+      "last_seen_at": "2026-12-23T19:15:43.817376"
     },
     {
       "id": 1206378,
@@ -3793,7 +4254,7 @@
       "skills": [],
       "posted_at": "2026-12-13T18:55:42.353000",
       "first_seen_at": "2026-12-14T19:13:10.555869",
-      "last_seen_at": "2026-12-22T19:13:19.779521"
+      "last_seen_at": "2026-12-23T19:15:23.015124"
     },
     {
       "id": 1207755,
@@ -3844,7 +4305,7 @@
       "skills": [],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-14T21:04:59.917358",
-      "last_seen_at": "2026-12-22T19:23:05.868046"
+      "last_seen_at": "2026-12-23T20:42:41.704143"
     },
     {
       "id": 1205471,
@@ -3893,7 +4354,7 @@
       ],
       "posted_at": "2026-12-11T08:28:14",
       "first_seen_at": "2026-12-11T21:11:59.827503",
-      "last_seen_at": "2026-12-22T20:30:05.719366"
+      "last_seen_at": "2026-12-23T20:23:05.298790"
     },
     {
       "id": 1205470,
@@ -3943,7 +4404,7 @@
       ],
       "posted_at": "2026-12-11T08:28:14",
       "first_seen_at": "2026-12-11T21:11:57.473114",
-      "last_seen_at": "2026-12-22T20:30:03.968917"
+      "last_seen_at": "2026-12-23T20:23:03.573346"
     },
     {
       "id": 1203797,
@@ -3997,7 +4458,7 @@
       ],
       "posted_at": "2026-12-11T03:08:55",
       "first_seen_at": "2026-12-11T17:42:57.948189",
-      "last_seen_at": "2026-12-22T21:08:23.227921"
+      "last_seen_at": "2026-12-23T21:16:23.923267"
     },
     {
       "id": 1203874,
@@ -4062,7 +4523,7 @@
       ],
       "posted_at": "2026-12-11T01:35:09",
       "first_seen_at": "2026-12-11T19:01:50.873281",
-      "last_seen_at": "2026-12-22T19:46:44.663165"
+      "last_seen_at": "2026-12-23T19:46:23.093935"
     },
     {
       "id": 1204118,
@@ -4118,7 +4579,7 @@
       ],
       "posted_at": "2026-12-10T22:22:06.991000",
       "first_seen_at": "2026-12-11T19:22:34.917554",
-      "last_seen_at": "2026-12-22T19:40:54.097054"
+      "last_seen_at": "2026-12-23T19:35:05.207210"
     },
     {
       "id": 1204565,
@@ -4174,59 +4635,7 @@
       ],
       "posted_at": "2026-12-10T18:23:17",
       "first_seen_at": "2026-12-11T19:52:52.162600",
-      "last_seen_at": "2026-12-22T20:27:18.934545"
-    },
-    {
-      "id": 1205037,
-      "title": "【商业交易TNS】治理策略实习生",
-      "company": "小红书",
-      "brand": "小红书",
-      "company_logo_url": null,
-      "company_tags": [
-        "unicorn"
-      ],
-      "url": "https://job.xiaohongshu.com/campus/position/23383",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "产品",
-      "subcategory": "产品经理",
-      "category_l3": null,
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [],
-      "graduation_requirement": "本科及以上在读，每周可出勤 4 天及以上，实习期 3 个月以上（可长期实习者优先）\n招聘对象：面向 非应届在校同学，日常实习岗位",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "unknown",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 150,
-      "salary_max": 200,
-      "skills": [
-        "数据分析",
-        "case 调研"
-      ],
-      "posted_at": "2026-12-10T16:00:00",
-      "first_seen_at": "2026-12-11T20:49:14.091576",
-      "last_seen_at": "2026-12-22T19:23:05.868046"
+      "last_seen_at": "2026-12-23T20:51:02.061298"
     },
     {
       "id": 1202379,
@@ -4283,7 +4692,7 @@
       ],
       "posted_at": "2026-12-10T09:35:27",
       "first_seen_at": "2026-12-10T20:30:58.385849",
-      "last_seen_at": "2026-12-22T19:36:05.031582"
+      "last_seen_at": "2026-12-23T19:44:00.357310"
     },
     {
       "id": 1203283,
@@ -4335,68 +4744,7 @@
       ],
       "posted_at": "2026-12-10T06:21:42",
       "first_seen_at": "2026-12-11T05:35:25.851211",
-      "last_seen_at": "2026-12-22T21:18:49.498990"
-    },
-    {
-      "id": 1202985,
-      "title": "AI 产品经理实习生（营销补贴提效方向）",
-      "company": "美团",
-      "brand": "美团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3cAZJK1BQ1LPpEMFi4eaXWh.png",
-      "company_tags": [
-        "internet",
-        "unicorn",
-        "listed"
-      ],
-      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4991961421",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "产品",
-      "subcategory": "产品经理",
-      "category_l3": "AI产品经理",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "经济学",
-        "统计学",
-        "数据科学",
-        "人工智能",
-        "计算机类"
-      ],
-      "graduation_requirement": "本科及以上在读",
-      "major_requirement": "专业不限，计算机、人工智能、统计学、数据科学、经济学等相关专业优先。",
-      "major_status": "unrestricted",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "大模型产品",
-        "数据分析能力",
-        "数据分析工具"
-      ],
-      "posted_at": "2026-12-10T00:42:27",
-      "first_seen_at": "2026-12-10T21:12:57.547705",
-      "last_seen_at": "2026-12-22T20:27:18.934545"
+      "last_seen_at": "2026-12-23T21:12:34.839117"
     },
     {
       "id": 1202068,
@@ -4460,7 +4808,7 @@
       ],
       "posted_at": "2026-12-10T00:16:19.747000",
       "first_seen_at": "2026-12-10T19:41:09.844963",
-      "last_seen_at": "2026-12-22T19:27:33.211521"
+      "last_seen_at": "2026-12-23T19:29:34.272811"
     },
     {
       "id": 1209338,
@@ -4522,7 +4870,7 @@
       ],
       "posted_at": "2026-12-09T22:03:07.207000",
       "first_seen_at": "2026-12-15T19:25:12.257816",
-      "last_seen_at": "2026-12-22T19:23:53.225550"
+      "last_seen_at": "2026-12-23T19:25:55.235015"
     },
     {
       "id": 1209108,
@@ -4590,7 +4938,7 @@
       ],
       "posted_at": "2026-12-09T22:03:07.207000",
       "first_seen_at": "2026-12-15T19:24:12.027726",
-      "last_seen_at": "2026-12-22T19:23:02.636438"
+      "last_seen_at": "2026-12-23T19:25:01.484339"
     },
     {
       "id": 1209350,
@@ -4642,7 +4990,7 @@
       ],
       "posted_at": "2026-12-09T18:22:25.267000",
       "first_seen_at": "2026-12-15T19:25:12.257816",
-      "last_seen_at": "2026-12-22T19:23:53.225550"
+      "last_seen_at": "2026-12-23T19:25:55.235015"
     },
     {
       "id": 1209122,
@@ -4694,7 +5042,7 @@
       ],
       "posted_at": "2026-12-09T18:22:25.267000",
       "first_seen_at": "2026-12-15T19:24:12.027726",
-      "last_seen_at": "2026-12-22T19:23:02.636438"
+      "last_seen_at": "2026-12-23T19:25:01.484339"
     },
     {
       "id": 1209347,
@@ -4747,7 +5095,7 @@
       "skills": [],
       "posted_at": "2026-12-09T18:14:52.501000",
       "first_seen_at": "2026-12-15T19:25:12.257816",
-      "last_seen_at": "2026-12-22T19:23:53.225550"
+      "last_seen_at": "2026-12-23T19:25:55.235015"
     },
     {
       "id": 1200165,
@@ -4800,7 +5148,7 @@
       ],
       "posted_at": "2026-12-09T08:32:05",
       "first_seen_at": "2026-12-09T20:21:58.423607",
-      "last_seen_at": "2026-12-22T20:28:21.914421"
+      "last_seen_at": "2026-12-23T20:01:01.116148"
     },
     {
       "id": 1199239,
@@ -4846,7 +5194,7 @@
       "skills": [],
       "posted_at": "2026-12-09T07:38:14",
       "first_seen_at": "2026-12-09T19:27:22.950929",
-      "last_seen_at": "2026-12-22T19:26:38.936535"
+      "last_seen_at": "2026-12-23T19:26:43.957866"
     },
     {
       "id": 1199242,
@@ -4901,7 +5249,7 @@
       "skills": [],
       "posted_at": "2026-12-09T06:06:30",
       "first_seen_at": "2026-12-09T19:27:22.950929",
-      "last_seen_at": "2026-12-22T19:26:38.936535"
+      "last_seen_at": "2026-12-23T19:26:43.957866"
     },
     {
       "id": 1199073,
@@ -4960,7 +5308,7 @@
       ],
       "posted_at": "2026-12-09T01:32:23.991000",
       "first_seen_at": "2026-12-09T19:20:16.044921",
-      "last_seen_at": "2026-12-22T19:13:40.536941"
+      "last_seen_at": "2026-12-23T19:15:43.817376"
     },
     {
       "id": 1199066,
@@ -5015,7 +5363,7 @@
       "skills": [],
       "posted_at": "2026-12-09T01:32:23.991000",
       "first_seen_at": "2026-12-09T19:19:58.324922",
-      "last_seen_at": "2026-12-22T19:13:19.779521"
+      "last_seen_at": "2026-12-23T19:15:23.015124"
     },
     {
       "id": 1199687,
@@ -5070,7 +5418,7 @@
       ],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-09T19:46:54.395513",
-      "last_seen_at": "2026-12-22T19:51:02.968609"
+      "last_seen_at": "2026-12-23T19:46:22.351585"
     },
     {
       "id": 1197339,
@@ -5126,7 +5474,7 @@
       ],
       "posted_at": "2026-12-08T08:04:37",
       "first_seen_at": "2026-12-08T19:46:49.875612",
-      "last_seen_at": "2026-12-22T20:07:02.035216"
+      "last_seen_at": "2026-12-23T20:03:33.034993"
     },
     {
       "id": 1197683,
@@ -5182,7 +5530,7 @@
       ],
       "posted_at": "2026-12-08T06:40:51",
       "first_seen_at": "2026-12-08T20:15:16.896218",
-      "last_seen_at": "2026-12-22T20:43:02.892363"
+      "last_seen_at": "2026-12-23T20:37:17.232990"
     },
     {
       "id": 1200563,
@@ -5243,7 +5591,7 @@
       ],
       "posted_at": "2026-12-08T01:34:00",
       "first_seen_at": "2026-12-09T20:43:51.287432",
-      "last_seen_at": "2026-12-22T20:05:43.080269"
+      "last_seen_at": "2026-12-23T20:22:28.198643"
     },
     {
       "id": 1196514,
@@ -5301,7 +5649,7 @@
       ],
       "posted_at": "2026-12-08T00:23:58.184000",
       "first_seen_at": "2026-12-08T19:08:32.668510",
-      "last_seen_at": "2026-12-22T19:07:34.021500"
+      "last_seen_at": "2026-12-23T19:09:37.762091"
     },
     {
       "id": 1198619,
@@ -5354,7 +5702,7 @@
       ],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-08T21:13:18.763743",
-      "last_seen_at": "2026-12-22T20:43:03.338143"
+      "last_seen_at": "2026-12-23T20:30:52.718269"
     },
     {
       "id": 1196669,
@@ -5407,7 +5755,7 @@
       ],
       "posted_at": "2026-12-07T09:30:13",
       "first_seen_at": "2026-12-08T19:18:05.309283",
-      "last_seen_at": "2026-12-22T21:10:48.353618"
+      "last_seen_at": "2026-12-23T21:18:48.003234"
     },
     {
       "id": 1195905,
@@ -5461,7 +5809,7 @@
       ],
       "posted_at": "2026-12-07T07:29:07",
       "first_seen_at": "2026-12-07T21:00:58.962656",
-      "last_seen_at": "2026-12-22T19:31:06.755004"
+      "last_seen_at": "2026-12-23T19:31:06.399000"
     },
     {
       "id": 1194965,
@@ -5525,7 +5873,7 @@
       ],
       "posted_at": "2026-12-07T01:38:12.031000",
       "first_seen_at": "2026-12-07T19:40:17.435627",
-      "last_seen_at": "2026-12-22T19:27:33.211521"
+      "last_seen_at": "2026-12-23T19:29:34.272811"
     },
     {
       "id": 1194331,
@@ -5582,7 +5930,7 @@
       ],
       "posted_at": "2026-12-07T00:39:46.436000",
       "first_seen_at": "2026-12-07T19:07:53.055161",
-      "last_seen_at": "2026-12-22T19:04:41.694398"
+      "last_seen_at": "2026-12-23T19:06:48.372131"
     },
     {
       "id": 1192634,
@@ -5642,7 +5990,7 @@
       ],
       "posted_at": "2026-12-04T09:29:39",
       "first_seen_at": "2026-12-04T20:21:56.368967",
-      "last_seen_at": "2026-12-22T20:28:21.914421"
+      "last_seen_at": "2026-12-23T20:01:01.116148"
     },
     {
       "id": 1192439,
@@ -5695,7 +6043,7 @@
       ],
       "posted_at": "2026-12-04T09:09:08",
       "first_seen_at": "2026-12-04T19:59:35.240376",
-      "last_seen_at": "2026-12-22T19:31:56.501033"
+      "last_seen_at": "2026-12-23T19:31:56.347046"
     },
     {
       "id": 1192619,
@@ -5738,7 +6086,7 @@
       ],
       "posted_at": "2026-12-04T04:28:42",
       "first_seen_at": "2026-12-04T20:19:52.955835",
-      "last_seen_at": "2026-12-22T19:33:33.746009"
+      "last_seen_at": "2026-12-23T19:33:38.293481"
     },
     {
       "id": 1193056,
@@ -5795,7 +6143,7 @@
       ],
       "posted_at": "2026-12-03T17:02:27",
       "first_seen_at": "2026-12-04T20:46:16.412768",
-      "last_seen_at": "2026-12-22T20:39:08.394436"
+      "last_seen_at": "2026-12-23T21:02:22.736918"
     },
     {
       "id": 1193413,
@@ -5857,7 +6205,7 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T21:14:01.171879",
-      "last_seen_at": "2026-12-22T20:47:17.543814"
+      "last_seen_at": "2026-12-23T20:57:06.134629"
     },
     {
       "id": 1188080,
@@ -5906,63 +6254,7 @@
       ],
       "posted_at": "2026-12-03T12:29:33",
       "first_seen_at": "2026-12-03T17:55:11.636548",
-      "last_seen_at": "2026-12-22T19:53:06.497952"
-    },
-    {
-      "id": 1188063,
-      "title": "AI MaaS平台研发实习生",
-      "company": "哔哩哔哩",
-      "brand": "哔哩哔哩",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4qYxCi2zMBQd2BNVnt48jDJi.png",
-      "company_tags": [
-        "internet",
-        "listed"
-      ],
-      "url": "https://jobs.bilibili.com/campus/positions/31601",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "产品",
-      "subcategory": "产品经理",
-      "category_l3": "AI产品经理",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "计算机类",
-        "软件工程"
-      ],
-      "graduation_requirement": "全日制本科及以上在读",
-      "major_requirement": "全日制本科及以上在读，计算机、软件工程、AI 相关专业优先",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "各类大模型",
-        "API 调用经验"
-      ],
-      "posted_at": "2026-12-03T03:05:22",
-      "first_seen_at": "2026-12-03T17:54:57.490673",
-      "last_seen_at": "2026-12-22T20:28:21.914421"
+      "last_seen_at": "2026-12-23T19:50:28.934693"
     },
     {
       "id": 1187031,
@@ -6016,7 +6308,7 @@
       ],
       "posted_at": "2026-12-02T09:21:15",
       "first_seen_at": "2026-12-03T17:16:42.041014",
-      "last_seen_at": "2026-12-22T19:43:08.048398"
+      "last_seen_at": "2026-12-23T19:43:45.483704"
     },
     {
       "id": 1186178,
@@ -6071,7 +6363,7 @@
       ],
       "posted_at": "2026-12-02T05:16:33.430000",
       "first_seen_at": "2026-12-03T16:37:52.107582",
-      "last_seen_at": "2026-12-22T19:40:54.097054"
+      "last_seen_at": "2026-12-23T19:35:05.207210"
     },
     {
       "id": 1191437,
@@ -6137,7 +6429,7 @@
       ],
       "posted_at": "2026-12-02T03:36:43",
       "first_seen_at": "2026-12-03T19:51:58.089457",
-      "last_seen_at": "2026-12-22T22:18:23.677953"
+      "last_seen_at": "2026-12-23T22:18:33.611559"
     },
     {
       "id": 1211509,
@@ -6201,7 +6493,7 @@
       ],
       "posted_at": "2026-12-01T22:54:01.759000",
       "first_seen_at": "2026-12-16T19:27:00.666272",
-      "last_seen_at": "2026-12-22T19:27:05.925893"
+      "last_seen_at": "2026-12-23T19:29:07.061185"
     },
     {
       "id": 1190502,
@@ -6259,7 +6551,7 @@
       ],
       "posted_at": "2026-12-01T16:00:00",
       "first_seen_at": "2026-12-03T18:49:59.200194",
-      "last_seen_at": "2026-12-22T20:43:03.338143"
+      "last_seen_at": "2026-12-23T20:30:52.718269"
     },
     {
       "id": 1190772,
@@ -6328,7 +6620,7 @@
       ],
       "posted_at": "2026-11-30T19:01:57",
       "first_seen_at": "2026-12-03T18:49:02.253326",
-      "last_seen_at": "2026-12-22T21:04:24.408932"
+      "last_seen_at": "2026-12-23T20:49:05.492863"
     },
     {
       "id": 1183698,
@@ -6394,7 +6686,7 @@
       ],
       "posted_at": "2026-11-30T18:08:26",
       "first_seen_at": "2026-11-30T23:06:10.558622",
-      "last_seen_at": "2026-12-22T21:30:22.804393"
+      "last_seen_at": "2026-12-23T21:32:22.475469"
     },
     {
       "id": 1183699,
@@ -6456,7 +6748,7 @@
       ],
       "posted_at": "2026-11-30T18:06:34",
       "first_seen_at": "2026-11-30T23:06:10.558622",
-      "last_seen_at": "2026-12-22T21:30:22.804393"
+      "last_seen_at": "2026-12-23T21:32:22.475469"
     },
     {
       "id": 1183700,
@@ -6514,7 +6806,7 @@
       ],
       "posted_at": "2026-11-30T18:01:24",
       "first_seen_at": "2026-11-30T23:06:10.558622",
-      "last_seen_at": "2026-12-22T21:30:22.804393"
+      "last_seen_at": "2026-12-23T21:32:22.475469"
     },
     {
       "id": 1183033,
@@ -6573,7 +6865,7 @@
       ],
       "posted_at": "2026-11-30T17:41:02",
       "first_seen_at": "2026-11-30T21:29:27.823785",
-      "last_seen_at": "2026-12-22T20:44:22.549964"
+      "last_seen_at": "2026-12-23T20:34:22.850241"
     },
     {
       "id": 1186769,
@@ -6624,7 +6916,7 @@
       ],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T17:06:30.662172",
-      "last_seen_at": "2026-12-22T19:53:14.316154"
+      "last_seen_at": "2026-12-23T19:54:39.180639"
     },
     {
       "id": 1180793,
@@ -6737,7 +7029,7 @@
       ],
       "posted_at": "2026-11-30T14:27:18",
       "first_seen_at": "2026-11-30T22:31:21.757903",
-      "last_seen_at": "2026-12-22T19:55:07.756395"
+      "last_seen_at": "2026-12-23T20:03:16.032434"
     },
     {
       "id": 1183272,
@@ -6799,7 +7091,7 @@
       ],
       "posted_at": "2026-11-30T11:59:35",
       "first_seen_at": "2026-11-30T21:48:38.190569",
-      "last_seen_at": "2026-12-22T20:12:14.239217"
+      "last_seen_at": "2026-12-23T20:09:59.565278"
     },
     {
       "id": 1180654,
@@ -6850,7 +7142,7 @@
       ],
       "posted_at": "2026-11-30T11:54:16",
       "first_seen_at": "2026-11-30T19:02:41.805243",
-      "last_seen_at": "2026-12-22T19:33:51.354115"
+      "last_seen_at": "2026-12-23T19:41:47.486194"
     },
     {
       "id": 1179005,
@@ -6914,7 +7206,7 @@
       ],
       "posted_at": "2026-11-27T18:44:20",
       "first_seen_at": "2026-11-27T22:18:53.284530",
-      "last_seen_at": "2026-12-22T20:09:29.736801"
+      "last_seen_at": "2026-12-23T20:26:39.444094"
     },
     {
       "id": 1179167,
@@ -6963,7 +7255,7 @@
       "skills": [],
       "posted_at": "2026-11-27T15:28:19",
       "first_seen_at": "2026-11-27T22:44:49.176527",
-      "last_seen_at": "2026-12-22T22:08:54.237933"
+      "last_seen_at": "2026-12-23T22:10:34.583066"
     },
     {
       "id": 1178552,
@@ -7020,7 +7312,7 @@
       ],
       "posted_at": "2026-11-27T10:30:50.356000",
       "first_seen_at": "2026-11-27T21:03:38.848995",
-      "last_seen_at": "2026-12-22T19:01:53.544275"
+      "last_seen_at": "2026-12-23T19:01:46.054195"
     },
     {
       "id": 1190019,
@@ -7083,291 +7375,7 @@
       ],
       "posted_at": "2026-11-27T07:27:53",
       "first_seen_at": "2026-12-03T18:32:46.998313",
-      "last_seen_at": "2026-12-22T20:01:25.491029"
-    },
-    {
-      "id": 1175924,
-      "title": "推荐策略产品实习生（AI推荐方向）",
-      "company": "SHEIN",
-      "brand": "希音",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2h3F0V2C189x2I7PAR4pliUt.png",
-      "company_tags": [
-        "unicorn",
-        "listed"
-      ],
-      "url": "https://app.mokahr.com/campus-recruitment/shein/2932#/job/f9d9b3b7-b8b7-418e-bef9-89ca34d20c55",
-      "status": "open",
-      "cities": [],
-      "locations": [],
-      "recruit_type": "intern",
-      "category": "产品",
-      "subcategory": "产品经理",
-      "category_l3": "AI产品经理",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [],
-      "graduation_requirement": "本科或研究生在读",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "有互联网产品实习经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "产品原型工具",
-        "excel等办公软件"
-      ],
-      "posted_at": "2026-11-26T16:27:11",
-      "first_seen_at": "2026-11-26T21:41:17.646510",
-      "last_seen_at": "2026-12-22T20:04:45.438588"
-    },
-    {
-      "id": 1174430,
-      "title": "推荐策略产品实习生（AI推荐方向）",
-      "company": "希音",
-      "brand": "希音",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2h3F0V2C189x2I7PAR4pliUt.png",
-      "company_tags": [
-        "unicorn",
-        "listed"
-      ],
-      "url": "https://careers.shein.cn/Recruit?id=f9d9b3b7-b8b7-418e-bef9-89ca34d20c55",
-      "status": "open",
-      "cities": [
-        "深圳"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "深圳"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "产品",
-      "subcategory": "产品经理",
-      "category_l3": "AI产品经理",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "消费/零售"
-      ],
-      "majors": [],
-      "graduation_requirement": "本科或研究生在读，有互联网产品实习经验；",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "产品原型工具",
-        "excel等办公软件"
-      ],
-      "posted_at": "2026-11-26T16:27:11",
-      "first_seen_at": "2026-11-26T19:18:47.528753",
-      "last_seen_at": "2026-12-22T20:39:16.560845"
-    },
-    {
-      "id": 1176227,
-      "title": "机器人场景方案策划实习生",
-      "company": "北京亦庄机器人科技产业发展有限公司",
-      "brand": "北京亦庄机器人科技产业发展",
-      "company_logo_url": null,
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://yzkgbdagroup.zhiye.com/intern/detail?jobAdId=343c38d0-89c5-4cc2-833e-057965b8ea74",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "产品",
-      "subcategory": "产品经理",
-      "category_l3": "产品专员/助理",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "建筑/房地产"
-      ],
-      "majors": [
-        "机械类",
-        "人工智能",
-        "自动化",
-        "软件工程",
-        "工商管理",
-        "市场营销"
-      ],
-      "graduation_requirement": "本科及以上在校学生",
-      "major_requirement": "机械、自动化、人工智能、软件工程、市场营销、工商管理等相关专业优先",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "在读学生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 165,
-      "salary_max": 195,
-      "skills": [
-        "文字表达能力",
-        "基础方案撰写",
-        "PPT制作"
-      ],
-      "posted_at": "2026-11-26T15:09:07",
-      "first_seen_at": "2026-11-26T22:54:13.305229",
-      "last_seen_at": "2026-12-22T22:34:33.701347"
-    },
-    {
-      "id": 1175663,
-      "title": "产品工程师实习生，产品设计—北京",
-      "company": "特斯拉",
-      "brand": "特斯拉",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4E1tmE19H3TL1MZOV5dW9Qj.png",
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://app.mokahr.com/campus-recruitment/tesla/41460#/job/52b55463-27b7-465e-8dba-d5b44aacafe8",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "产品",
-      "subcategory": "产品经理",
-      "category_l3": "产品经理",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [
-        "数学类",
-        "数据科学",
-        "计算机科学与技术",
-        "软件工程"
-      ],
-      "graduation_requirement": "目前正在获取本科、硕士、工商管理硕士或其他技术学位的过程中，包括但不限于：计算机科学、软件工程、工程、数学、数据科学",
-      "major_requirement": "目前正在获取本科、硕士、工商管理硕士或其他技术学位的过程中，包括但不限于：计算机科学、软件工程、工程、数学、数据科学",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "分析和定量技能",
-        "使用数据和指标来进行假设和决策",
-        "沟通能力",
-        "业务理解能力",
-        "分析能力",
-        "敏捷开发",
-        "产品管理工具",
-        "书面和口头中英文交流能力"
-      ],
-      "posted_at": "2026-11-26T13:38:49",
-      "first_seen_at": "2026-11-26T21:14:31.763804",
-      "last_seen_at": "2026-12-22T20:39:38.772178"
-    },
-    {
-      "id": 1175664,
-      "title": "产品工程师实习生，韩语-北京",
-      "company": "特斯拉",
-      "brand": "特斯拉",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4E1tmE19H3TL1MZOV5dW9Qj.png",
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://app.mokahr.com/campus-recruitment/tesla/41460#/job/e5a1399f-e07b-43c3-8a37-0b0e2a74744a",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "产品",
-      "subcategory": "产品经理",
-      "category_l3": "产品经理",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [
-        "数学类",
-        "数据科学",
-        "计算机科学与技术",
-        "软件工程"
-      ],
-      "graduation_requirement": "目前正在获取本科、硕士、工商管理硕士或其他技术学位的过程中，包括但不限于：计算机科学、软件工程、工程、数学、数据科学",
-      "major_requirement": "目前正在获取本科、硕士、工商管理硕士或其他技术学位的过程中，包括但不限于：计算机科学、软件工程、工程、数学、数据科学",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "韩语听说能力",
-        "分析和定量技能",
-        "使用数据和指标来进行假设和决策",
-        "沟通能力",
-        "业务理解能力",
-        "分析能力",
-        "技术开发的最佳实践（如敏捷开发等）",
-        "产品管理工具"
-      ],
-      "posted_at": "2026-11-26T13:28:29",
-      "first_seen_at": "2026-11-26T21:14:31.763804",
-      "last_seen_at": "2026-12-22T20:39:38.772178"
+      "last_seen_at": "2026-12-23T19:59:16.098776"
     }
   ]
 }
