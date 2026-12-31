@@ -2,7 +2,7 @@
 
 最近 30 天企业官网新发布的产品经理方向的实习岗位，兼顾 2026 届春招补录与 2027 届实习，共 **118** 个，每天自动更新。
 
-最近更新：**2026-12-30**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2026-12-31**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -30,23 +30,27 @@
 
 ## 目录
 
-- [产品专员/助理](#产品专员助理)（58）
-- [AI产品经理](#ai产品经理)（35）
-- [产品经理](#产品经理)（9）
-- [用户研究](#用户研究)（2）
+- [产品专员/助理](#产品专员助理)（62）
+- [AI产品经理](#ai产品经理)（34）
+- [产品经理](#产品经理)（8）
 - [电商产品经理](#电商产品经理)（2）
+- [用户研究](#用户研究)（1）
 - [数据产品经理](#数据产品经理)（1）
 - [移动产品经理](#移动产品经理)（1）
-- [其他](#其他)（10）
+- [其他](#其他)（9）
 
 ## 产品专员/助理
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **字节跳动** | **[抖音极速版策略产品实习生 - 抖音增长](https://jinliqiuzhi.com/jobs/1231319.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_internship&utm_content=%E4%BA%A7%E5%93%81%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 北京 | 2026-12-30 | — |
+| **北京奥实体育计时服务** | **[产品助理岗（偏软件系统）实习生](https://jinliqiuzhi.com/jobs/1232449.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_internship&utm_content=%E4%BA%A7%E5%93%81%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 北京 | 2026-12-30 | — |
+| **美团** | **[酒店供给产品实习生](https://jinliqiuzhi.com/jobs/1232323.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_internship&utm_content=%E4%BA%A7%E5%93%81%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 北京 | 2026-12-30 | — |
+| **百度** | **[产品实习生（J108231）](https://jinliqiuzhi.com/jobs/1232014.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_internship&utm_content=%E4%BA%A7%E5%93%81%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 北京 | 2026-12-30 | — |
+| ↳ | **[热点产品运营实习生（J108230）](https://jinliqiuzhi.com/jobs/1232010.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_internship&utm_content=%E4%BA%A7%E5%93%81%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 北京 | 2026-12-30 | — |
 | **小米** | **[安全隐私产品经理实习生](https://jinliqiuzhi.com/jobs/1229551.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_internship&utm_content=%E4%BA%A7%E5%93%81%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 北京 | 2026-12-29 | — |
 | **小红书** | **[小红书线索广告产品运营实习生](https://jinliqiuzhi.com/jobs/1229965.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_internship&utm_content=%E4%BA%A7%E5%93%81%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 北京 | 2026-12-29 | — |
-| **字节跳动** | **[产品实习生 - 国际化商业安全](https://jinliqiuzhi.com/jobs/1227539.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_internship&utm_content=%E4%BA%A7%E5%93%81%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 北京 | 2026-12-28 | — |
-| **小红书** | **[商业化产品策略运营实习生](https://jinliqiuzhi.com/jobs/1228434.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_internship&utm_content=%E4%BA%A7%E5%93%81%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 北京 | 2026-12-28 | — |
+| ↳ | **[商业化产品策略运营实习生](https://jinliqiuzhi.com/jobs/1228434.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_internship&utm_content=%E4%BA%A7%E5%93%81%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 北京 | 2026-12-28 | — |
 | **上海希夕智能科技** | **[AI 产品运营实习生（机器人视觉数据方向）](https://jinliqiuzhi.com/jobs/1226843.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_internship&utm_content=%E4%BA%A7%E5%93%81%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 上海 | 2026-12-25 | — |
 | **XREAL** | **[AR 眼镜产品经理实习生（软件方向）](https://jinliqiuzhi.com/jobs/1225858.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_internship&utm_content=%E4%BA%A7%E5%93%81%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 北京 | 2026-12-25 | — |
 | **滴滴** | **[日常实习-产品实习生-企业服务事业群【MJ021124】](https://jinliqiuzhi.com/jobs/1226187.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_internship&utm_content=%E4%BA%A7%E5%93%81%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | — | 2026-12-25 | — |
@@ -106,11 +110,13 @@
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **字节跳动** | **[AI产品实习生（创作与效果评测） - TikTok](https://jinliqiuzhi.com/jobs/1231321.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_internship&utm_content=AI%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86)** | 上海 | 2026-12-30 | — |
+| **百度** | **[AI产品实习生（J108201）](https://jinliqiuzhi.com/jobs/1232017.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_internship&utm_content=AI%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86)** | 北京 | 2026-12-30 | — |
+| ↳ | **[百度AI搜索-文心助手产品实习生（J108232）](https://jinliqiuzhi.com/jobs/1232015.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_internship&utm_content=AI%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86)** | 北京 | 2026-12-30 | — |
 | **小米** | **[AI 策略产品实习生-2027届](https://jinliqiuzhi.com/jobs/1229554.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_internship&utm_content=AI%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86)** | 北京 | 2026-12-29 | — |
 | **字节跳动** | **[抖音星图产品实习生 - 抖音品牌营销与星图达人](https://jinliqiuzhi.com/jobs/1229783.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_internship&utm_content=AI%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86)** | 北京 | 2026-12-29 | — |
 | **小红书** | **[点点 AI 搜索产品经理实习生](https://jinliqiuzhi.com/jobs/1229966.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_internship&utm_content=AI%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86)** | 北京 | 2026-12-29 | — |
 | **滴滴** | **[日常实习-数据产品实习生-国际化【MJ021135】](https://jinliqiuzhi.com/jobs/1228422.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_internship&utm_content=AI%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86)** | 北京 | 2026-12-28 | — |
-| **字节跳动** | **[流量激励AI产品实习生 - TikTok直播](https://jinliqiuzhi.com/jobs/1227543.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_internship&utm_content=AI%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86)** | 北京 | 2026-12-28 | — |
 | **顺丰科技** | **[产品经理(实习生)](https://jinliqiuzhi.com/jobs/1228773.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_internship&utm_content=AI%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86)** | — | 2026-12-28 | — |
 | **小红书** | **[小红书智能客服产品实习生](https://jinliqiuzhi.com/jobs/1228435.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_internship&utm_content=AI%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86)** | 上海 | 2026-12-28 | — |
 | **作业帮** | **[产品实习生（D111988）](https://jinliqiuzhi.com/jobs/1224488.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_internship&utm_content=AI%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86)** | 北京 | 2026-12-24 | — |
@@ -119,8 +125,6 @@
 | **中国平安** | **[智能项目岗](https://jinliqiuzhi.com/jobs/1223137.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_internship&utm_content=AI%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86)** | 上海 | 2026-12-23 | — |
 | **百融智能** | **[AI产品实习生](https://jinliqiuzhi.com/jobs/1223177.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_internship&utm_content=AI%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86)** | — | 2026-12-23 | — |
 | **长鑫存储** | **[产品实习生(J22129)](https://jinliqiuzhi.com/jobs/1223047.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_internship&utm_content=AI%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86)** | 合肥 | 2026-12-23 | — |
-| **百度** | **[贴吧主端AI产品经理实习生（J108100）](https://jinliqiuzhi.com/jobs/1222204.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_internship&utm_content=AI%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86)** | 北京 | 2026-12-23 | — |
-| ↳ | **[AI产品经理实习生-健康行业（J108103）](https://jinliqiuzhi.com/jobs/1222202.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_internship&utm_content=AI%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86)** | 北京 | 2026-12-23 | — |
 | **韶音** | **[产品经理实习生（运动生理方向）](https://jinliqiuzhi.com/jobs/1221225.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_internship&utm_content=AI%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86)** | — | 2026-12-22 | — |
 | **合合信息** | **[AI产品实习生(J14708)](https://jinliqiuzhi.com/jobs/1219185.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_internship&utm_content=AI%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86)** | 上海 | 2026-12-21 | — |
 | **小米** | **[零售 AI 产品实习生-2027届](https://jinliqiuzhi.com/jobs/1217684.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_internship&utm_content=AI%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86)** | 北京 | 2026-12-21 | — |
@@ -140,14 +144,12 @@
 | **懂车帝** | **[产品经理实习生（AIGC 创作方向）](https://jinliqiuzhi.com/jobs/1194331.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_internship&utm_content=AI%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86)** | 北京 | 2026-12-07 | — |
 | **中国平安** | **[实习生（AI应用方向）](https://jinliqiuzhi.com/jobs/1193056.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_internship&utm_content=AI%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86)** | 上海 | 2026-12-04 | — |
 | **月之暗面** | **[Kimi Agent 产品工程师（实习）](https://jinliqiuzhi.com/jobs/1188080.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_internship&utm_content=AI%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86)** | — | 2026-12-03 | — |
-| **上海人工智能实验室** | **[【实习】AI系统与平台产品-系统平台中心](https://jinliqiuzhi.com/jobs/1190502.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_internship&utm_content=AI%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86)** | 上海 | 2026-12-02 | — |
 
 ## 产品经理
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
-| **百度** | **[日语输入法产品经理实习生（J108205）](https://jinliqiuzhi.com/jobs/1230183.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_internship&utm_content=%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86)** | 深圳 | 2026-12-29 | — |
-| ↳ | **[产品经理实习生（基础设施供应链方向）（J108172）](https://jinliqiuzhi.com/jobs/1228110.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_internship&utm_content=%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86)** | 北京 | 2026-12-28 | — |
+| **百度** | **[医疗行业产品经理（J108191）](https://jinliqiuzhi.com/jobs/1232009.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_internship&utm_content=%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86)** | 北京 | 2026-12-30 | — |
 | **快手** | **[快影商业化实习生（广告变现方向）](https://jinliqiuzhi.com/jobs/1224611.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_internship&utm_content=%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86)** | 北京 | 2026-12-24 | — |
 | ↳ | **[广告策略产品实习生（投放策略方向）](https://jinliqiuzhi.com/jobs/1224613.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_internship&utm_content=%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86)** | 北京 | 2026-12-24 | — |
 | **美团** | **[效果广告策略产品实习生](https://jinliqiuzhi.com/jobs/1224353.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_internship&utm_content=%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86)** | 北京 | 2026-12-24 | — |
@@ -156,19 +158,18 @@
 | **元气森林** | **[饮料产品经理实习生](https://jinliqiuzhi.com/jobs/1199066.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_internship&utm_content=%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86)** | 北京、上海 | 2026-12-09 | — |
 | **深圳市智显机器人科技** | **[产品工程师(J13863)](https://jinliqiuzhi.com/jobs/1191437.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_internship&utm_content=%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86)** | 北京 | 2026-12-02 | — |
 
-## 用户研究
-
-| 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
-|---|---|---|---|---|
-| **西门子** | **[UE实习生](https://jinliqiuzhi.com/jobs/1229433.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_internship&utm_content=%E7%94%A8%E6%88%B7%E7%A0%94%E7%A9%B6)** | — | 2026-12-29 | — |
-| **百度** | **[用户研究实习生（J108177）](https://jinliqiuzhi.com/jobs/1228108.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_internship&utm_content=%E7%94%A8%E6%88%B7%E7%A0%94%E7%A9%B6)** | 北京 | 2026-12-28 | — |
-
 ## 电商产品经理
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
 | **小红书** | **[电商直播私域用户产品经理实习生](https://jinliqiuzhi.com/jobs/1222795.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_internship&utm_content=%E7%94%B5%E5%95%86%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86)** | 上海 | 2026-12-23 | — |
 | **哔哩哔哩** | **[交易C2C产品实习生](https://jinliqiuzhi.com/jobs/1200165.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_internship&utm_content=%E7%94%B5%E5%95%86%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86)** | 上海 | 2026-12-09 | — |
+
+## 用户研究
+
+| 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
+|---|---|---|---|---|
+| **西门子** | **[UE实习生](https://jinliqiuzhi.com/jobs/1229433.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_internship&utm_content=%E7%94%A8%E6%88%B7%E7%A0%94%E7%A9%B6)** | — | 2026-12-29 | — |
 
 ## 数据产品经理
 
@@ -195,7 +196,6 @@
 | ↳ | **[【Tencent Cloud 2028 Bright Star Program】 Product Solution Architect Intern, MaaS 108514](https://jinliqiuzhi.com/jobs/1219259.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_internship&utm_content=other)** | — | 2026-12-21 | — |
 | **腾讯** | **[【Tencent Cloud 2028 Bright Star Program】 Product Solution Architect Intern, Data & AI 108527](https://jinliqiuzhi.com/jobs/1219258.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_internship&utm_content=other)** | — | 2026-12-21 | — |
 | **Tencent** | **[【Tencent Cloud 2028 Bright Star Program】 Product Solution Architect Intern, Cloud Compute 108508](https://jinliqiuzhi.com/jobs/1219257.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_internship&utm_content=other)** | — | 2026-12-21 | — |
-| **美团** | **[办公AI产品运营（实习）](https://jinliqiuzhi.com/jobs/1215647.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_internship&utm_content=other)** | 北京、上海 | 2026-12-18 | — |
 
 ## 按方向看（锦鲤求职全职类岗位矩阵）
 
